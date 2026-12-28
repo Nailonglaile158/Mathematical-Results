@@ -1,0 +1,17 @@
+side,launch_distance,order,offset_sets,incidences,reflected,transmitted,disrupted
+1,2,ascending,1,2,2,0,0
+1,3,descending,1,2,2,0,0
+2,4,ascending,2,12,2,0,10
+2,5,descending,2,12,2,0,10
+3,6,ascending,4,48,2,2,44
+3,7,descending,4,48,2,2,44
+4,8,ascending,8,160,2,12,146
+4,9,descending,8,160,2,12,146
+5,10,ascending,16,480,2,48,430
+5,11,descending,16,480,2,48,430
+6,12,ascending,32,1344,2,160,1182
+6,13,descending,32,1344,2,160,1182
+7,14,ascending,64,3584,2,480,3102
+7,15,descending,64,3584,2,480,3102
+8,16,ascending,128,9216,2,1344,7870
+8,17,descending,128,9216,2,1344,7870

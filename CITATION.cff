@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the relevant study and include the commit identifier."
+title: "Mathematical Results: Four-Particle Dynamics, Strip Optimization and Propagation Time"
+authors:
+  - name: "Nailonglaile158"
+repository-code: "https://github.com/Nailonglaile158/Mathematical-Results"
+type: software
